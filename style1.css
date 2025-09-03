@@ -1,0 +1,114 @@
+/*   =========================   Custom Colours   =========================   */
+
+:root {
+    --primary-colour: 11, 13, 23;
+    --secondary-colour: 208, 214, 249;
+    --tertiary-color: 255, 255, 255;
+}
+
+
+
+
+/*   =========================   Reset   =========================   */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    line-height: 1.5rem;
+    min-height: 100vh;
+}
+
+img,
+picture {
+    max-width: 100%;
+    display: block;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* remove animations for people who've turned them off, for accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+
+
+/*   =========================    Colours   =========================   */
+.bg-prim {
+    background-color: var(--primary-colour);
+}
+
+.bg-sec {
+    background-color: var(--secondary-colour);
+}
+
+.bg-ter {
+    background-color: var(--tertiary-color);
+}
+
+.text-prim {
+    color: var(--primary-colour);
+}
+
+.text-sec {
+    color: var(--secondary-colour);
+}
+
+.text-ter {
+    color: var(--tertiary-color);
+}
+
+
+
+/*   =========================   Utility Classes   =========================   */
+
+.flex {
+    display: flex;
+}
+
+.grid {
+    display: grid;
+    gap: var(--gap, 1rem);
+}
+
+.container {
+    padding: 0 2rem;
+    max-width: 80rem;
+    margin: auto;
+}
+
+/* hides content visually but keep it readable by screen readers. */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
